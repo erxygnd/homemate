@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"eros-dateapp","appId":"1:20078393900:android:be0457a4dc462839d16f89","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"eros-dateapp","configurations":{"android":"1:20078393900:android:be0457a4dc462839d16f89","web":"1:20078393900:web:95c78f924133557fd16f89"}}}}}}
